@@ -182,6 +182,12 @@ collections:
     output: true
     sort_by: order
 
+  #Added for the portfolio section
+  portfolio:
+    output: true
+    sort_by: date  
+  #Added for the portfolio section
+  
 defaults:
   - scope:
       path: "" # An empty string here means all files in the project

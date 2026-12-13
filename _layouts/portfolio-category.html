@@ -1,0 +1,44 @@
+---
+layout: page
+---
+
+<div class="portfolio-category">
+
+  <div class="portfolio-category-intro">
+    <p>{{ page.description }}</p>
+  </div>
+
+  {% assign entries = site.portfolio | where: "category", page.category | sort: "date" | reverse %}
+
+  {% if entries.size > 0 %}
+
+    <div id="post-list">
+    {% for entry in entries %}
+        <article class="card-wrapper">
+        <a href="{{ entry.url | relative_url }}" class="card post-preview">
+            <div class="card-body">
+            <h2 class="card-title">{{ entry.title }}</h2>
+            <p class="card-text">
+                {{ entry.excerpt | strip_html | truncate: 180 }}
+            </p>
+
+            {% if entry.date %}
+                <div class="text-muted">
+                <small>{{ entry.date | date: "%B %d, %Y" }}</small>
+                </div>
+            {% endif %}
+            </div>
+        </a>
+        </article>
+    {% endfor %}
+    </div>
+
+  {% else %}
+
+    <p class="text-muted">
+      No portfolio entries have been published in this category yet.
+    </p>
+
+  {% endif %}
+
+</div>
