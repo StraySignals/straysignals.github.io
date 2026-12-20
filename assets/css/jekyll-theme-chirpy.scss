@@ -1,0 +1,63 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+
+/* append your custom style below */
+
+/* Portfolio Category Cards */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: 1fr; /*repeat(2, minmax(0, 1fr));*/
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.portfolio-category-card {
+  display: block;
+  padding: 1.5rem;
+  border: 1px solid var(--main-border-color);
+  border-radius: 10px;
+  text-decoration: none !important;
+  color: var(--text-color) !important;
+  background: var(--card-bg);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.portfolio-category-card h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.portfolio-category-card p {
+  color: var(--text-muted-color);
+  font-size: 0.9rem;
+}
+
+.portfolio-category-card span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 576px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}
