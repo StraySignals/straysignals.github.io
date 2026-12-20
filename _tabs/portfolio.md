@@ -1,8 +1,7 @@
 ---
 layout: page
-title: Portfolio
 icon: fas fa-briefcase
-order: 5
+order: 2
 permalink: /portfolio/
 ---
 

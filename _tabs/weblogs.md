@@ -10,7 +10,7 @@ This is the web logs.
 
 <div class="portfolio-grid">
 
-  <a href="{{ '/weblogs/rabbit-hole/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-id-card"></i>
     <h3>Down the Rabbit Hole</h3>
     <p> RESEARCH · INVESTIGATION · LEARNING SERIES </p>

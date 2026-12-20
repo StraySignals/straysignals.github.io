@@ -1,5 +1,5 @@
 ---
-title: I'm launching a web blog series!
+title: I'm launching a weblog series!
 date: 2026-12-20
 categories: General Technology
 tags: general, series,
