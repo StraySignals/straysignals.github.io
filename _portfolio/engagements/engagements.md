@@ -3,7 +3,7 @@ layout: page
 title: Engagements
 date: 2026-12-13
 icon: fas fa-briefcase
-permalink: /portfolio/engagements
+permalink: /portfolio/engagements/
 ---
 
 This section presents a collection of my technical contributions, professional engagements, and work-related activities throughout my experience in the IT field.
