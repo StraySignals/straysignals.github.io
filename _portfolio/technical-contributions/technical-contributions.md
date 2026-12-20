@@ -2,8 +2,6 @@
 layout: page
 title: Technical Contributions
 date: 2026-12-13
-icon: fas fa-briefcase
-order: 5
 permalink: /portfolio/technical-contributions/
 ---
 

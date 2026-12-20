@@ -2,8 +2,7 @@
 layout: page
 title: Professional Engagements
 date: 2026-12-13
-icon: fas fa-newspaper
-permalink: /portfolio/engagements/profesional-engagements
+permalink: /portfolio/engagements/profesional-engagements/
 category: engagements
 description: Publications, organizational contributions, and professional work.
 ---

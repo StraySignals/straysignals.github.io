@@ -2,8 +2,7 @@
 layout: page
 title: Institutional Engagements
 date: 2026-12-13
-icon: fas fa-newspaper
-permalink: /portfolio/engagements/institutional-engagements
+permalink: /portfolio/engagements/institutional-engagements/
 category: engagements
 description: Publications, organizational contributions, and professional work.
 ---

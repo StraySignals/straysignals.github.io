@@ -2,7 +2,6 @@
 layout: page
 title: Research and Development
 date: 2026-12-13
-icon: fas fa-newspaper
 permalink: /portfolio/technical-contributions/r&d/
 category: technical-contributions
 description: Publications, organizational contributions, and professional work.
