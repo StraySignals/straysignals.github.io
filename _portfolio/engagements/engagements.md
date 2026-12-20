@@ -3,7 +3,6 @@ layout: page
 title: Engagements
 date: 2026-12-13
 icon: fas fa-briefcase
-order: 5
 permalink: /portfolio/engagements
 ---
 
