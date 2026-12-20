@@ -4,7 +4,7 @@ date: 2026-12-20
 categories: General Technology
 tags: general, series,
 author: author_01
-image: /assets/img/welcome.png
+image: /assets/img/post_weblogs.png
 pin: true
 ---
 
