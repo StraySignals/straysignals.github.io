@@ -1,17 +1,16 @@
 ---
 # the default layout is 'page'
+Title: Web Logs
 icon: fas fa-file-pen
 order: 1
 permalink: /weblogs/
 ---
 
-## **THIS IS WEB LOGS!**
-
----
+This is the web logs. 
 
 <div class="portfolio-grid">
 
-  <a href="{{ '/categories/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/weblogs/rabbit-hole/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-id-card"></i>
     <h3>Down the Rabbit Hole</h3>
     <p> RESEARCH · INVESTIGATION · LEARNING SERIES </p>
@@ -19,7 +18,7 @@ permalink: /weblogs/
     <span>Read Me →</span>
   </a>
 
-  <a href="{{ '/archives/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-globe"> </i>
     <h3>Today I Learned</h3>    
     <p> SHORT-FORM · QUICK LESSONS · DISCOVERIES </p>
@@ -27,7 +26,7 @@ permalink: /weblogs/
     <span>Read Me →</span>
   </a>
 
-  <a href="{{ '/tags/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-microchip"></i>  
     <h3>Curiosity Logs</h3>
     <p> PERSONAL NOTES · OBSERVATIONS · EXPLORATIONS </p>
@@ -35,7 +34,7 @@ permalink: /weblogs/
     <span>Read Me →</span>
   </a>
 
-  <a href="{{ '/tags/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-microchip"></i>  
     <h3>Lessons from the Field</h3>
     <p> PRACTICAL EXPERIENCE · REFLECTIONS · APPLICATIONS </p>
@@ -43,7 +42,7 @@ permalink: /weblogs/
     <span>Read Me →</span>
   </a>
 
-  <a href="{{ '/tags/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-microchip"></i>  
     <h3>The Technical Bried</h3>
     <p> TECHNICAL DOCUMENTATION · EXPLAINERS · REFERENCES </p>
@@ -51,7 +50,7 @@ permalink: /weblogs/
     <span>Read Me →</span>
   </a>
 
-  <a href="{{ '/tags/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-microchip"></i>  
     <h3>Signal Boost</h3>
     <p> CURATED RESOURCES · EXTERNAL READS · RECOMMENDATIONS </p>
