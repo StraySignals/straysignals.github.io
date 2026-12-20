@@ -77,4 +77,22 @@ Below is the list of my notable projects. It's a collection of personal and inst
     </div>
   </div>
 
+  <div class="col">
+    <div class="card h-100">
+      <img src="/assets/img/projects/page_nfrdi-projects.png"
+           class="card-img-top"
+           alt="NFRDI Curated Projects">
+      <div class="card-body">
+        <h5 class="card-title">
+            <a href="https://nfrdi-projects.carrd.co/"> NFRDI Curated Projects </a> 
+        </h5>
+        <p class="text-muted small mb-2">Institutional Project</p>
+        <p class="card-text">
+          Designed and configured a digital business card microsite using Carrd to showcase NFRDI projects at public exhibits.
+        </p>
+        <p class="text-muted small mb-2"><b><a href="https://carrd.com/"> Carrd </a></b> · Subscribed Platform </p>              
+      </div>
+    </div>
+  </div>
+
 </div>

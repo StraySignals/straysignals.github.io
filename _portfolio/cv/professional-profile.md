@@ -36,7 +36,7 @@ DA-National Fisheries Research and Development Institute
 
 ## Projects
 
-- Please see my at the [Projects](../technical-contributions/projects) tab.
+- Please see my at the [Projects](../technical-contributions/projects){:target="_blank"} tab.
 
 ## Technical Skills & Competencies
 
