@@ -22,7 +22,7 @@ These records serve as a professional reference of my experiences, continuous le
     <span> VIEW INSTITUTIONAL ENGAGEMENTS →</span>
   </a>
 
-  <a href="{{ '/portfolio/engagements/profesional-engagements/' | relative_url }}" class="portfolio-category-card">
+  <a href="{{ '/portfolio/engagements/professional-engagements/' | relative_url }}" class="portfolio-category-card">
     <h3>Professional Engagements</h3>
     <p>Publications, institutional collaborations, benchmarking activities, trainings conducted, and professional work.</p>
     <span>VIEW PROFESSIONAL ENGAGEMENTS →</span>

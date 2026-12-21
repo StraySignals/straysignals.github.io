@@ -2,7 +2,7 @@
 layout: page
 title: Professional Engagements
 date: 2026-12-13
-permalink: /portfolio/engagements/profesional-engagements/
+permalink: /portfolio/engagements/professional-engagements/
 category: engagements
 description: Publications, organizational contributions, and professional work.
 ---
