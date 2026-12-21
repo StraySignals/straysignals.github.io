@@ -9,6 +9,10 @@ description: Publications, organizational contributions, and professional work.
 
 Official office engagements, assignments, and participation in institutional activities pursuant to issued memoranda and directives.
 
+For additional information regarding content attribution and the use of published materials, please refer to the [Content Disclaimer](/portfolio/engagements/#content-disclaimer).
+
+<hr>
+
 |#| Role |Memo | Date | Title | Source | Related Article | Remarks |
 |---|---|---|---|---|---|---|---|
 |1| Beta-Tester | M25-080 | May 22, 2025 | Conduct of Information Systems <br> Demonstration and Pilot Testing | NFRDI <br> Office Memorandum | [NFRDI celebrates 7th anniversary, <br> launches OASIS to streamline internal services](https://nfrdi.da.gov.ph/2026/02/20/nfrdi-celebrates-7th-anniversary-launches-oasis-to-streamline-internal-services/) | Beta testing of two (2) OASIS System: <br> - Records Retrieval and Management System <br> - Service Desk and Support Center |

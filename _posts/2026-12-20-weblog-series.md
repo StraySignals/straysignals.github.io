@@ -1,8 +1,8 @@
 ---
 title: I'm launching a weblog series!
 date: 2026-12-20
-categories: General Technology
-tags: general, series,
+categories: General
+tags: general series
 author: author_01
 image: /assets/img/post_weblogs.png
 pin: true

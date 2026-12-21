@@ -6,56 +6,58 @@ order: 1
 permalink: /weblogs/
 ---
 
-This is the web logs. 
+
+![Something is compiling](/assets/img/something-is-compiling.png)
+
+## Website Development Notice
+<hr>
+
+<b> Stray Signals </b> is currently undergoing active development, improvements, and feature enhancements. While most pages remain accessible, you may encounter occasional layout changes, incomplete content, or limited functionality as the website continues to evolve.
+
+I appreciate your patience and understanding during this process. If you encounter any issues or require assistance, please contact me through [LinkedIn](https://www.linkedin.com/in/rhedyn-delossantos/){:target="_blank"}.
+
+<b> Thank you for visiting Stray Signals. </b>
+
+<hr>
+
 
 <div class="portfolio-grid">
 
   <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-id-card"></i>
-    <h3>Down the Rabbit Hole</h3>
-    <p> RESEARCH · INVESTIGATION · LEARNING SERIES </p>
+    <i class="fa-solid fa-caret-down"></i> <b> Down the Rabbit Hole </b> 
     <p> Long-form explorations of subjects that deserve more than a surface-level explanation. </p>
-    <span>Read Me →</span>
+    <span> RESEARCH · INVESTIGATION · LEARNING SERIES <br> Click to read more → </span>
   </a>
 
   <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-globe"> </i>
-    <h3>Today I Learned</h3>    
-    <p> SHORT-FORM · QUICK LESSONS · DISCOVERIES </p>
+    <i class="fa-solid fa-caret-down"></i> <b> Today I Learned </b> 
     <p> Small discoveries, useful commands, concepts, technical explanations, and things learned along the way. </p>
-    <span>Read Me →</span>
+    <span> SHORT-FORM · QUICK LESSONS · DISCOVERIES <br> Click to read more → </span>
   </a>
 
   <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-microchip"></i>  
-    <h3>Curiosity Logs</h3>
-    <p> PERSONAL NOTES · OBSERVATIONS · EXPLORATIONS </p>
+    <i class="fa-solid fa-caret-down"></i> <b> Curiosity Logs </b> 
     <p> A place for questions, interesting observations, ideas, and discoveries that don't necessarily require a formal tutorial or research article. </p>
-    <span>Read Me →</span>
+    <span> PERSONAL NOTES · OBSERVATIONS · EXPLORATIONS  <br> Click to read more → </span>
   </a>
 
   <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-microchip"></i>  
-    <h3>Lessons from the Field</h3>
-    <p> PRACTICAL EXPERIENCE · REFLECTIONS · APPLICATIONS </p>
+    <i class="fa-solid fa-caret-down"></i> <b> Lessons from the Field </b>
     <p> Document actual experiences, challenges, mistakes, and lessons learned from implementing technology or working on projects. </p>
-    <span>Read Me →</span>
+    <span> PRACTICAL EXPERIENCE · REFLECTIONS · APPLICATIONS  <br> Click to read more → </span>
   </a>
 
   <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-microchip"></i>  
-    <h3>The Technical Bried</h3>
-    <p> TECHNICAL DOCUMENTATION · EXPLAINERS · REFERENCES </p>
+    <i class="fa-solid fa-caret-down"></i> <b> The Technical Brief </b> 
     <p> Structured technical write-ups, how-to guides, configurations, command references, and documentation. </p>
-    <span>Read Me →</span>
+    <span> TECHNICAL DOCUMENTATION · EXPLAINERS · REFERENCES  <br> Click to read more → </span>
   </a>
 
   <a href="{{ '/weblogs/' | relative_url }}" class="portfolio-category-card">
     <i class="fas fa-microchip"></i>  
-    <h3>Signal Boost</h3>
-    <p> CURATED RESOURCES · EXTERNAL READS · RECOMMENDATIONS </p>
+    <i class="fa-solid fa-caret-down"></i> <b> Signal Boost </b>
     <p> Interesting articles, open-source projects, research publications, tools, and resources worth sharing. </p>
-    <span>Read Me →</span>
+    <span> TECHNICAL DOCUMENTATION · EXPLAINERS · REFERENCES  <br> Click to read more → </span>
   </a>
 
 

@@ -2,10 +2,14 @@
 layout: page
 title: Event Participations
 date: 2026-12-13
-permalink: /portfolio/engagements/event-participations
+permalink: /portfolio/engagements/event-participations/
 category: engagements
 description: Publications, organizational contributions, and professional work.
 ---
+
+For additional information regarding content attribution and the use of published materials, please refer to the [Content Disclaimer](/portfolio/engagements/#content-disclaimer).
+
+<hr>
 
 **With published articles**
 

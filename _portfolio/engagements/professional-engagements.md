@@ -7,6 +7,10 @@ category: engagements
 description: Publications, organizational contributions, and professional work.
 ---
 
+For additional information regarding content attribution and the use of published materials, please refer to the [Content Disclaimer](/portfolio/engagements/#content-disclaimer).
+
+<hr>
+
 **DA-NFRDI - Engagements and Contributions in Published Articles**
 
 |#| Type | Date | Title | Contribution | Source | Remarks |

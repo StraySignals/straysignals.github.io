@@ -6,10 +6,14 @@ permalink: /portfolio/professional-profile/
 category: cv
 description: Professional background and qualifications.
 ---
-
-## Overview
+<!-- Opening -->
+<h2> <b> RHEDYN MARCK DELOS SANTOS </b> <br> 
+     <i> :\ Technical Generalist </i>
+</h2>
+<p> <b>IT Management & Operations · Information Systems · Cybersecurity · Research </b> </p> 
 
 An IT professional with over six years of experience spanning IT operations, technical support, software development, graphics design, and project management. Experienced in supporting technology-driven operations, coordinating technical and administrative activities, and contributing to institutional projects and initiatives. Currently working within the fisheries research sector, managing information resources. Continuously expanding technical competencies in networking, cybersecurity, infrastructure management, and technology research through professional training, independent study, and practical application.
+
 
 ## Let's Connect
 For professional inquiries, collaboration opportunities, or further information about my background, experience, and projects, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/rhedyn-delossantos/){:target="_blank"}, or explore my work on [Github](https://github.com/rhed-IT){:target="_blank"}. I'm always open to meaningful professional connections, knowledge-sharing, and opportunities to learn, contribute, and grow.

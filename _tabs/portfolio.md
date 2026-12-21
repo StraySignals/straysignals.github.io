@@ -18,24 +18,21 @@ Feel free to look around and [connect with me](https://www.linkedin.com/in/rhedy
 <div class="portfolio-grid">
 
   <a href="{{ '/portfolio/professional-profile/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-id-card"></i>
     <h3>Professional Profile</h3>
     <p>Professional background, qualifications, skills, and experience.</p>
-    <span>VIEW PROFILE →</span>
+    <span> <i class="fas fa-id-card"> </i> &ensp; &ensp; VIEW PROFILE </span>
   </a>
 
   <a href="{{ '/portfolio/engagements/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-globe"> </i>
     <h3>Engagements</h3>    
     <p>Publications, organizational contributions, and professional work.</p>
-    <span>VIEW ENGAGEMENTS →</span>
+    <span> <i class="fas fa-globe"> </i> &ensp; &ensp; VIEW ENGAGEMENTS </span>
   </a>
 
-  <a href="{{ '/portfolio/technical-contributions/' | relative_url }}" class="portfolio-category-card">
-    <i class="fas fa-microchip"></i>  
+  <a href="{{ '/portfolio/technical-contributions/' | relative_url }}" class="portfolio-category-card"> 
     <h3>Technical Contributions</h3>
     <p>IT operations, technical support, infrastructure, and technology-related work.</p>
-    <span>VIEW TECHNICAL WORK →</span>
+    <span> <i class="fas fa-microchip"> </i> &ensp; &ensp; VIEW TECHNICAL WORK </span>
   </a>
 </div>
 
