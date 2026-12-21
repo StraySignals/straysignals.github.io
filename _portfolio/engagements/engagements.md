@@ -11,7 +11,7 @@ It highlights my involvement in various events, training programs, and initiativ
 
 These records serve as a professional reference of my experiences, continuous learning, and contributions, providing a broader perspective beyond my technical work.
 
-> <a id="content-disclaimer">**Content Disclaimer:**</a> This section contains references to publicly available institutional publications documenting activities and engagements in which I participated. All links direct readers to their respective original sources. Descriptions of my roles, responsibilities, and contributions are provided for personal professional documentation. Original publications and their associated materials remains attributed to its respective authors or publishers. 
+> <span id="content-disclaimer">**Content Disclaimer:**</span> This section contains references to publicly available institutional publications documenting activities and engagements in which I participated. All links direct readers to their respective original sources. Descriptions of my roles, responsibilities, and contributions are provided for personal professional documentation. Original publications and their associated materials remains attributed to its respective authors or publishers. 
 {: .prompt-warning }
 
 <div class="portfolio-grid">
