@@ -29,11 +29,18 @@ Feel free to look around and [connect with me](https://www.linkedin.com/in/rhedy
     <span> <i class="fas fa-globe"> </i> &ensp; &ensp; VIEW ENGAGEMENTS </span>
   </a>
 
-  <a href="{{ '/portfolio/technical-contributions/' | relative_url }}" class="portfolio-category-card"> 
-    <h3>Technical Contributions</h3>
+  <a href="{{ '/portfolio/technical-works/' | relative_url }}" class="portfolio-category-card"> 
+    <h3>Technical Works</h3>
     <p>IT operations, technical support, infrastructure, and technology-related work.</p>
-    <span> <i class="fas fa-microchip"> </i> &ensp; &ensp; VIEW TECHNICAL WORK </span>
+    <span> <i class="fas fa-microchip"> </i> &ensp; &ensp; VIEW TECHNICAL WORKS </span>
   </a>
+
+  <a href="{{ '/portfolio/trainings-and-courseworks/' | relative_url }}" class="portfolio-category-card"> 
+    <h3>Trainings and Courseworks</h3>
+    <p>Ongoing/Completed Trainings, accompanied courseworks, and self-initiated exercises. </p>
+    <span> <i class="fa-solid fa-laptop-code"></i> &ensp; &ensp; VIEW TRAININGS AND COURSEWORKS</span>
+  </a>
+
 </div>
 
 <br>
