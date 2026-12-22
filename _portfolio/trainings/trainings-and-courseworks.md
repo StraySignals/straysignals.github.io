@@ -25,7 +25,7 @@ Additional training programs and professional development records not featured i
 
   <a href="{{ '/portfolio/trainings-and-courseworks/junior-cyber-analyst' | relative_url }}" class="portfolio-category-card">
     <h3>CISCO Junior Cybersecurity Analyst</h3>
-    <p> CISCO · Netacad · In-progress </p>
+    <p> CISCO · Networking Academy (Netacad) · In-progress </p>
     <span> <i class="fa-solid fa-code"></i> &ensp; &ensp; View Training </span>
   </a>  
 

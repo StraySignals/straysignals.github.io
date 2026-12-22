@@ -9,6 +9,19 @@ description: Publications, organizational contributions, and professional work.
 
 Below is the list of my notable projects. It's a collection of personal and institutional projects involving open-source systems implementation, research, and development.
 
+It also includes coursework and self-initiated activities that demonstrate applied learning, independent investigation, and continued technical development.
+
+For easier navigation, the entries are organized into the following categories:
+
+1. [Personal Projects](#personal-projects) - Projects independently initiated, configured, customized, or developed to pursue personal interests and objectives.
+2. [Institutional Projects](#institutional-projects) - Projects undertaken in connection with professional responsibilities or institutional initiatives, covering system implementation, technology adoption, research, and development.
+3. [Courseworks](#courseworks) - Assignments, practical exercises, laboratory activities, and project-based outputs completed as part of formal training programs and educational activities.
+4. [Self-Initiated Activities](#self-initiated-activities) - Independent technical activities and undertakings pursued beyond formal coursework or assigned responsibilities, including experiments, explorations, supplementary investigations, and other areas of technical interest.
+
+<br>
+<br>
+<hr>
+
 ## Personal Projects
 
 <div class="row row-cols-1 row-cols-md-2 g-4">
@@ -94,4 +107,50 @@ Below is the list of my notable projects. It's a collection of personal and inst
     </div>
   </div>
 
+</div>
+
+<br>
+
+## Courseworks
+
+<div class="row row-cols-1 row-cols-md-2 g-4">
+
+  <div class="col">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">
+            <a href="https://straysignals.github.io"> StraySignals </a> 
+        </h5>
+        <p class="text-muted small mb-2">Courseworks</p>
+        <p class="card-text">
+          Personal blog and technical documentation platform for publishing projects, 
+          research, technical notes, and professional experiences.
+        </p>
+        <p class="text-muted small mb-2"><b><a href="https://jekyllrb.com/"> Jekyll </a></b> · Open-Source Static Site Generator</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<br>
+
+## Self-Initiated Activities
+
+<div class="row row-cols-1 row-cols-md-2 g-4">
+
+  <div class="col">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">
+            <a href="/portfolio/trainings-and-courseworks/ctia"> Cyber Threat Intelligence Analysis (CTIA) Level 3 </a> 
+        </h5>
+        <p class="text-muted small mb-2">Self-Initiated </p>
+        <p class="card-text">
+          Personal blog and technical documentation platform for publishing projects, 
+          research, technical notes, and professional experiences.
+        </p>
+        <p class="text-muted small mb-2"><b><a href="https://jekyllrb.com/"> Jekyll </a></b> · Open-Source Static Site Generator</p>
+      </div>
+    </div>
+  </div>
 </div>
